@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MONO</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- ========== HEADER ========== -->
+  <header class="header" id="headerEl">
+    <div class="header-inner">
+      <a href="#hero" class="header-logo">MONO</a>
+      <nav class="header-nav">
+        <a href="#technology">Design</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#accessories">Models</a>
+        <a href="#about">About</a>
+      </nav>
+      <div class="header-cta">
+        <a href="#reserve">Contact</a>
+      </div>
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle menu">
+        <svg id="menuIcon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        <svg id="closeIcon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" style="display:none"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#technology" onclick="closeMobile()">Design</a>
+      <a href="#gallery" onclick="closeMobile()">Gallery</a>
+      <a href="#accessories" onclick="closeMobile()">Models</a>
+      <a href="#about" onclick="closeMobile()">About</a>
+      <a href="#reserve" class="mobile-cta" onclick="closeMobile()">Contact</a>
+    </div>
+  </header>
+
+  <!-- ========== CHATBOT SECTION ========== -->
+  <!-- <div class="chat-inner">
+      <div class="chat-inner-padding">
+        <div class="chat-inner-btn">
+          Bt.
+        </div>
+      </div>
+  </div> -->
+
+  <!-- ========== HERO SECTION ========== -->
+  <section class="hero" id="hero">
+    <div class="hero-sticky">
+      <div class="hero-sticky-inner">
+        <div class="hero-bento" id="heroBento">
+          <!-- Left Column -->
+          <div class="hero-side-col" id="heroLeft">
+            <div class="hero-side-img"><img src="/images/hero-mono.png" alt="Modern architecture with corten steel"></div>
+            <div class="hero-side-img"><img src="/images/hero-side-2.png" alt="Aerial view of modern home"></div>
+          </div>
+          <!-- Center -->
+          <div class="hero-center" id="heroCenter">
+            <div class="hero-text-behind" id="heroTextBehind">
+              <h1>
+                <span style="animation-delay:0s">M</span>
+                <span style="animation-delay:0.08s">O</span>
+                <span style="animation-delay:0.16s">N</span>
+                <span style="animation-delay:0.24s">O</span>
+              </h1>
+            </div>
+            <img src="/images/hero-mono.png" alt="Modern architectural structure with reflection">
+          </div>
+          <!-- Right Column -->
+          <div class="hero-side-col" id="heroRight">
+            <div class="hero-side-img"><img src="/images/hero-side-3.png" alt="Interior view with landscape"></div>
+            <div class="hero-side-img"><img src="/images/hero-side-4.png" alt="Modern architecture at night"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Tagline -->
+    <div class="hero-tagline" id="heroTagline">
+      <p>Lightweight, durable<br>and adventure-ready.</p>
+    </div>
+    <div class="hero-scroll-space"></div>
+  </section>
+
+  <!-- ========== PHILOSOPHY SECTION ========== -->
+  <section class="philosophy" id="products">
+    <div class="philosophy-scroll" id="philosophyScroll">
+      <div class="philosophy-sticky">
+        <div class="philosophy-titles">
+          <div class="philosophy-titles-inner" id="philosophyTitles">
+            <div class="philosophy-title" id="phTitle0">Sustainable Architecture.</div>
+            <div class="philosophy-title" id="phTitle1">Built for Tomorrow.</div>
+            <div class="philosophy-title" id="phTitle2">Eco-Responsible.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="philosophy-desc" id="philosophyDesc">
+      <p id="philosophyWords"></p>
+    </div>
+  </section>
+
+  <!-- ========== FEATURED PRODUCTS (BENTO GRID) ========== -->
+  <section class="featured-products" id="technology">
+    <div class="featured-products-inner">
+      <div class="bento-grid" id="bentoGrid">
+        <div class="item col2 row2"><img src="/images/4312e1bb-e030-4528-b6df-8a6ea69fe384.png" alt="Architecture sketch 1"></div>
+        <div class="item"><img src="/images/b2401fa5-4eac-465f-b1f9-014aadc182ee.png" alt="Architecture sketch 2"></div>
+        <div class="item"><img src="/images/dd1b32a8-3722-4ea2-8808-10d53532809d.png" alt="Architecture sketch 3"></div>
+        <div class="item row2"><img src="/images/61af06cc-84d0-4031-a0ed-76fc43b1c1e1.png" alt="Architecture sketch 4"></div>
+        <div class="item"><img src="/images/249083d2-c49c-4c06-a125-376284d90c42.png" alt="Architecture sketch 5"></div>
+        <div class="item col2"><img src="/images/7638f650-8586-4403-8c13-141921a04f9d.png" alt="Architecture sketch 6"></div>
+        <div class="item"><img src="/images/5b3bdb95-fac7-4d22-aa97-98b5d547b2db.png" alt="Architecture sketch 7"></div>
+        <div class="item row2"><img src="/images/634f7bae-77a5-49d0-a0ab-5271a6194e66.png" alt="Architecture sketch 8"></div>
+        <div class="item col2"><img src="/images/09ffa8fd-cdd1-453f-9aa2-d6c702a1f4b5.png" alt="Architecture sketch 9"></div>
+        <div class="item"><img src="/images/040e36b1-d16f-474b-a712-a9979e6ab479.png" alt="Architecture sketch 10"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TECHNOLOGY SECTION ========== -->
+  <section class="technology" id="technologySection">
+    <div class="technology-sticky">
+      <div class="technology-sticky-inner">
+        <div class="technology-bento" id="techBento">
+          <!-- Left -->
+          <div class="technology-side" id="techLeft">
+            <img src="/images/interior-view.png" alt="Interior view with landscape">
+          </div>
+          <!-- Center -->
+          <div class="technology-center" id="techCenter">
+            <img src="/images/mono-1.png" alt="Modern architecture at sunrise" id="techImg1">
+            <img src="/images/mono-2.png" alt="Modern architecture in daylight" id="techImg2" style="opacity:0;transition:opacity 0.3s ease">
+            <img src="/images/mono-3.png" alt="Modern architecture at dusk" id="techImg3" style="opacity:0;transition:opacity 0.3s ease">
+            <img src="/images/mono-4.png" alt="Modern architecture at night" id="techImg4" style="opacity:0;transition:opacity 0.3s ease">
+            <div class="technology-overlay"></div>
+            <div class="technology-text-cycles" id="techTextCycles">
+              <h2 class="technology-cycle-title" id="techCycle0"></h2>
+              <h2 class="technology-cycle-title" id="techCycle1"></h2>
+              <h2 class="technology-cycle-title" id="techCycle2"></h2>
+            </div>
+          </div>
+          <!-- Right -->
+          <div class="technology-side" id="techRight">
+            <img src="/images/rusted-metal.png" alt="Rusted metal texture">
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="technology-scroll-space"></div>
+    <!-- Description -->
+    <div class="technology-description" id="techDescription">
+      <div class="gradient-top"></div>
+      <div class="text-content">
+        <p id="techDescWords"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== GALLERY SECTION ========== -->
+  <section class="gallery" id="gallery"></section>
+
+  <!-- ========== COLLECTION SECTION ========== -->
+  <section class="collection" id="accessories">
+    <div class="collection-header">
+      <h2>Surface Options</h2>
+    </div>
+    <!-- Mobile carousel -->
+    <div class="collection-grid-mobile">
+      <div class="collection-card">
+        <div class="collection-card-img"><img src="/images/hero-side-1.png" alt="Compact Model"></div>
+        <div class="collection-card-content"><div class="collection-card-row"><div><h3>Compact Model</h3><p>120m&sup2; living space with optimal energy efficiency</p></div><span class="price">$285,000</span></div></div>
+      </div>
+      <div class="collection-card">
+        <div class="collection-card-img"><img src="/images/hero-side-2.png" alt="Standard Model"></div>
+        <div class="collection-card-content"><div class="collection-card-row"><div><h3>Standard Model</h3><p>180m&sup2; perfect balance of space and sustainability</p></div><span class="price">$395,000</span></div></div>
+      </div>
+      <div class="collection-card">
+        <div class="collection-card-img"><img src="/images/hero-side-4.png" alt="Premium Model"></div>
+        <div class="collection-card-content"><div class="collection-card-row"><div><h3>Premium Model</h3><p>250m&sup2; expansive design with maximum comfort</p></div><span class="price">$525,000</span></div></div>
+      </div>
+    </div>
+    <!-- Desktop grid -->
+    <div class="collection-grid-desktop">
+      <div class="collection-card">
+        <div class="collection-card-img"><img src="/images/hero-side-1.png" alt="Compact Model"></div>
+        <div class="collection-card-content"><div class="collection-card-row"><div><h3>Compact Model</h3><p>120m&sup2; living space with optimal energy efficiency</p></div><span class="price">$285,000</span></div></div>
+      </div>
+      <div class="collection-card">
+        <div class="collection-card-img"><img src="/images/hero-side-2.png" alt="Standard Model"></div>
+        <div class="collection-card-content"><div class="collection-card-row"><div><h3>Standard Model</h3><p>180m&sup2; perfect balance of space and sustainability</p></div><span class="price">$395,000</span></div></div>
+      </div>
+      <div class="collection-card">
+        <div class="collection-card-img"><img src="/images/hero-side-4.png" alt="Premium Model"></div>
+        <div class="collection-card-content"><div class="collection-card-row"><div><h3>Premium Model</h3><p>250m&sup2; expansive design with maximum comfort</p></div><span class="price">$525,000</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== EDITORIAL SECTION ========== -->
+  <section class="editorial">
+    <div class="editorial-video-wrapper" id="editorialVideo">
+      <video autoplay loop muted playsinline id="editorialVideoEl"
+        src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/27eb7fb4-0105-4010-ac9e-0ac977a31b05_1-FZ89nvBAAsR3caRJbhYv7T2mjBofth.mp4">
+      </video>
+    </div>
+    <div class="specs-grid">
+      <div class="spec-item"><p class="spec-label">Surface Area</p><p class="spec-value">180m&sup2;</p></div>
+      <div class="spec-item"><p class="spec-label">Energy Use</p><p class="spec-value">15 kWh/m&sup2;</p></div>
+      <div class="spec-item"><p class="spec-label">Solar Panels</p><p class="spec-value">40 m&sup2;</p></div>
+      <div class="spec-item"><p class="spec-label">Carbon Balance</p><p class="spec-value">-20%</p></div>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIALS SECTION ========== -->
+  <section class="testimonials" id="about">
+    <div class="testimonials-image-wrapper">
+      <img src="/images/mono-2.png" alt="Modern corten steel architecture in natural landscape">
+      <div class="testimonials-gradient"></div>
+      <div class="testimonials-text">
+        <p>A passive house that combines contemporary design with environmental respect &mdash; built for those who refuse to choose between modern comfort and ecological responsibility.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer>
+    <div class="footer-main">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#hero" class="logo">MONO</a>
+          <p>Sustainable design homes combining contemporary aesthetics with energy efficiency and eco-friendly materials.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#technology">Technology</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#accessories">Accessories</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>About</h4>
+          <ul>
+            <li><a href="#">Our Story</a></li>
+            <li><a href="#">Team</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Service</h4>
+          <ul>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Shipping</a></li>
+            <li><a href="#">Returns</a></li>
+            <li><a href="#">Warranty</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-bottom-left">&copy; 2026 MONO. All rights reserved.</p>
+      <div class="footer-social">
+        <a href="#">Instagram</a>
+        <a href="#">Twitter</a>
+        <a href="#">YouTube</a>
+      </div>
+    </div>
+  </footer>
+  <script src="./script.js"></script>
+</body>
+</html>
